@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Termux Fullstack App</title>
+    <link rel="stylesheet" href="/style.css">
+    <style>
+        /* Fallback inline styles */
+        body { 
+            background-color: #121212; 
+            color: #ffffff; 
+            font-family: Arial, sans-serif; 
+            padding: 20px; 
+        }
+        .container { 
+            max-width: 800px; 
+            margin: 0 auto; 
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>📱 Termux Fullstack App</h1>
+        <p>Backend + Frontend running on Android!</p>
+        
+        <div class="add-item">
+            <input type="text" id="itemInput" placeholder="Enter item text...">
+            <button onclick="addItem()">Add Item</button>
+        </div>
+        
+        <div id="itemsList">
+            <!-- Items will be loaded here -->
+        </div>
+        
+        <div class="status">
+            <p id="status">Loading...</p>
+        </div>
+    </div>
+
+    <script src="/script.js"></script>
+    <script>
+        // Fallback script
+        if (typeof window.fetch === 'undefined') {
+            alert('Your browser doesn\'t support fetch API. Try using Chrome.');
+        }
+    </script>
+</body>
+</html>
